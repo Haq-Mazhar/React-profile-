@@ -1,0 +1,65 @@
+ .course-card {
+  max-width: 650px;
+  margin: 0 auto 20px;
+  padding: 28px;
+  background-color: #172438;
+  border: 1px solid #2d425c;
+  border-top: 4px solid #60a5fa;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.course-card h2 {
+  margin: 0 0 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #2d425c;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.course-card p {
+  margin: 0 0 12px;
+  padding: 14px 16px;
+  background-color: #213249;
+  border: 1px solid #2d425c;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #f1f5f9;
+  overflow-wrap: break-word;
+}
+
+.course-card p:hover {
+  border-color: #60a5fa;
+}
+
+.course-card strong {
+  color: #94a3b8;
+}
+
+.course-list {
+  margin: 20px 0 0;
+  padding: 16px 16px 16px 36px;
+  background-color: #213249;
+  border: 1px solid #2d425c;
+  border-left: 4px solid #60a5fa;
+  border-radius: 10px;
+  color: #f1f5f9;
+  font-size: 15px;
+}
+
+.course-list li {
+  margin-bottom: 10px;
+}
+
+.course-list li:last-child {
+  margin-bottom: 0;
+}
+
+ 
+@media (max-width: 480px) {
+  .course-card {
+    padding: 18px;
+  }
+}
